@@ -4,6 +4,7 @@
   "description": "Switch akun push dan akun commit GitHub per repo langsung dari status bar.",
   "version": "0.1.0",
   "publisher": "demtimcod",
+  "icon": "images/icon.png",
   "engines": {
     "vscode": "^1.85.0"
   },
