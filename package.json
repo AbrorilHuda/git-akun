@@ -1,0 +1,56 @@
+{
+  "name": "git-akun",
+  "displayName": "Git Akun",
+  "description": "Switch akun push dan akun commit GitHub per repo langsung dari status bar.",
+  "version": "0.1.0",
+  "publisher": "demtimcod",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "SCM Providers"
+  ],
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "gitAkun.addAccount",
+        "title": "Git Akun: Tambah Akun"
+      },
+      {
+        "command": "gitAkun.manageAccounts",
+        "title": "Git Akun: Kelola Akun"
+      },
+      {
+        "command": "gitAkun.switch",
+        "title": "Git Akun: Pilih Akun Repo Ini"
+      },
+      {
+        "command": "gitAkun.repoInfo",
+        "title": "Git Akun: Info Repo"
+      },
+      {
+        "command": "gitAkun.fixLogin",
+        "title": "Git Akun: Perbaiki Login"
+      },
+      {
+        "command": "gitAkun.reset",
+        "title": "Git Akun: Reset Repo Ini"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test": "node --test out/test/**/*.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.7.0"
+  }
+}
